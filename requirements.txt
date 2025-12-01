@@ -1,0 +1,7 @@
+ollama
+django
+django-ninja
+django-ninja-extra
+django-ninja-jwt
+psycopg2-binary
+pydantic-ai
