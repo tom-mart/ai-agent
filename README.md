@@ -89,7 +89,8 @@ src/
 ## 📚 Article Series
 This project is accompanied by a Medium article series:
 1.  [Part 1: Project Setup](https://medium.com/@tom.mart/build-self-hosted-ai-agent-with-ollama-pydantic-ai-and-django-ninja-53c6b3f14a1d) - Initial configuration
-2.  [Part 2: Coming Soon] - Memory management for AI agents
+2. [Part 2: Memory](https://medium.com/@tom.mart/build-self-hosted-ai-agent-with-ollama-pydantic-ai-and-django-ninja-65214a3afb35) - Memory Layer
+3.  [Part 3: Coming Soon]
 
 ## 📄 License
 This project is for educational purposes only. Use it as a foundation for your own AI applications.
