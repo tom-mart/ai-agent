@@ -1,7 +1,16 @@
-ollama
+# Django dependencies
+
 django
 django-ninja
 django-ninja-extra
 django-ninja-jwt
-psycopg2-binary
+
+# AI Agent dependencies
+
+ollama
 pydantic-ai
+
+# DB dependencies
+
+psycopg2-binary
+pgvector
